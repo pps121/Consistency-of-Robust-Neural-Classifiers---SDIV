@@ -1,7 +1,6 @@
 {
-  "prepared_at": "2026-11-23T02:56:15.065729+00:00",
-  "prepared": {
-    "vision": [
+    "vision": 
+  [
       {
         "dataset": "mnist",
         "cache": "/workspace/aaai27_run_retry1/data/processed_v1/mnist_28",
@@ -38,8 +37,10 @@
         "test_count": 2005,
         "processed_arrays_persisted": true
       }
-    ],
-    "nlp": [
+  ],
+  
+    "nlp": 
+  [
       {
         "dataset": "emotion",
         "model": "bert-base-uncased",
@@ -52,8 +53,6 @@
         "tokenizer": "BertTokenizerFast",
         "encoder": "BertModel"
       }
-    ],
-    "data_directory": "/workspace/aaai27_run_retry1/data"
-  },
-  "run_signature": "7e408091e105ce369913be1740252c5905e1eeeb29596c2421fb3bd986cec0d9"
+  ]
+
 }
