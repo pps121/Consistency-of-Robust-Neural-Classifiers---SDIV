@@ -1,0 +1,58 @@
+{
+    "vision": 
+  [
+      {
+        "dataset": "mnist",
+        "cache": "/workspace/aaai27_run_retry1/data/processed_v1/mnist_28",
+        "image_size": 28,
+        "patch_size": 7,
+        "train_count": 60000,
+        "test_count": 10000,
+        "processed_arrays_persisted": true
+      },
+      {
+        "dataset": "cifar10",
+        "cache": "/workspace/aaai27_run_retry1/data/processed_v1/cifar10_28",
+        "image_size": 28,
+        "patch_size": 7,
+        "train_count": 50000,
+        "test_count": 10000,
+        "processed_arrays_persisted": true
+      },
+      {
+        "dataset": "pathmnist",
+        "cache": "/workspace/aaai27_run_retry1/data/processed_v1/pathmnist_64",
+        "image_size": 64,
+        "patch_size": 8,
+        "train_count": 89996,
+        "test_count": 7180,
+        "processed_arrays_persisted": true
+      },
+      {
+        "dataset": "dermamnist",
+        "cache": "/workspace/aaai27_run_retry1/data/processed_v1/dermamnist_64",
+        "image_size": 64,
+        "patch_size": 8,
+        "train_count": 7007,
+        "test_count": 2005,
+        "processed_arrays_persisted": true
+      }
+  ],
+  
+    "nlp": 
+  [
+      {
+        "dataset": "emotion",
+        "model": "bert-base-uncased",
+        "tokenizer": "BertTokenizerFast",
+        "encoder": "BertModel"
+      },
+      {
+        "dataset": "pubmedqa",
+        "model": "bert-base-uncased",
+        "tokenizer": "BertTokenizerFast",
+        "encoder": "BertModel"
+      }
+  ]
+
+}
