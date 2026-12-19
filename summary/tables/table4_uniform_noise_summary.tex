@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Uniform label-noise robustness across all 6 benchmarks and 5 noise rates (0\%--40\%, 30 cells total). Lower rank ($\downarrow$) is better. $^{\ddagger}$Indicates at least one cell with $\ge 99\%$ single-class predictions (DermaMNIST: MAE, GCE, SCE; PubMedQA: MAE, SCE).}
+\label{tab:uniform_noise_summary}
+\begin{tabular}{lcccccc}
+\toprule
+Loss & Mean Acc (\%) & 40\% Noise Acc (\%) & Mean Macro-F1 (\%) & Mean Acc Rank $\downarrow$ & Mean F1 Rank $\downarrow$ & Worst Rank $\downarrow$ \\
+\midrule
+CCE & 73.99 & 71.54 & 64.27 & 4.23 & 3.60 & \underline{8.5} \\
+MAE$^{\ddagger}$ & 71.43 & 69.09 & 52.36 & 7.23 & 8.45 & 9.0 \\
+GCE$^{\ddagger}$ & 72.94 & \underline{73.28} & 60.35 & 5.20 & 5.38 & 9.0 \\
+TruncGCE & 72.58 & 72.33 & 62.69 & 5.57 & 4.63 & 9.0 \\
+SCE$^{\ddagger}$ & 73.02 & 72.59 & 58.31 & 5.88 & 6.73 & 9.0 \\
+TDPD-CCE & \underline{74.12} & 71.66 & \textbf{64.54} & \underline{3.72} & \underline{3.28} & 9.0 \\
+TSCCE & 73.12 & 69.28 & 60.98 & 5.67 & 5.83 & 9.0 \\
+FCL & 73.79 & \textbf{73.43} & 63.04 & 4.20 & 4.17 & 9.0 \\
+\midrule
+SDIV (ours) & \textbf{74.45} & 72.98 & \underline{64.44} & \textbf{3.30} & \textbf{2.92} & \textbf{7.0} \\
+\bottomrule
+\end{tabular}
+\end{table}

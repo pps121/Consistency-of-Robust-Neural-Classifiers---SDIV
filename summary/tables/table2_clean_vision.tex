@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Held-out test accuracy (\%) under clean labels on vision benchmarks (5-fold CV validation-selected SDIV). Bold, underlined, and $^{\ddagger}$ denote best, second best, and constant-class predictions.}
+\label{tab:clean_vision}
+\begin{tabular}{lcccc}
+\toprule
+Loss & MNIST & CIFAR-10 & DermaMNIST & PathMNIST \\
+\midrule
+CCE & \textbf{98.36} & 56.02 & 71.87 & 82.08 \\
+MAE & 96.99 & 44.77 & 66.88$^{\ddagger}$ & 83.64 \\
+GCE & 97.75 & 52.66 & 66.88$^{\ddagger}$ & 83.50 \\
+TruncGCE & 97.90 & 50.08 & 71.57 & 82.12 \\
+SCE & 97.64 & 50.66 & 68.38 & \underline{84.54} \\
+TDPD-CCE & \underline{98.29} & \underline{56.65} & \underline{72.02} & \textbf{84.97} \\
+TSCCE & 89.30 & 54.56 & 70.77 & 80.11 \\
+FCL & 98.18 & 54.88 & 71.32 & 82.77 \\
+\midrule
+SDIV (ours) & 98.08 & \textbf{57.04} & \textbf{72.12} & 83.89 \\
+\bottomrule
+\end{tabular}
+\end{table}

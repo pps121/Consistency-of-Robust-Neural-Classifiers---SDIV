@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Held-out test accuracy (\%) under clean labels on NLP benchmarks (Emotion, PubMedQA; 5-fold CV validation-selected SDIV). Bold, underlined, and $^{\ddagger}$ denote best, second best, and constant-class predictions.}
+\label{tab:clean_nlp}
+\begin{tabular}{lcc}
+\toprule
+Loss & Emotion & PubMedQA \\
+\midrule
+CCE & 93.25 & 48.00 \\
+MAE & 92.70 & 55.33$^{\ddagger}$ \\
+GCE & 92.95 & 48.67 \\
+TruncGCE & 92.60 & \underline{52.00} \\
+SCE & 92.80 & 54.67$^{\ddagger}$ \\
+TDPD-CCE & \textbf{93.75} & 49.33 \\
+TSCCE & 91.20 & \textbf{54.00} \\
+FCL & 93.00 & 48.00 \\
+\midrule
+SDIV (ours) & \underline{93.50} & 48.67 \\
+\bottomrule
+\end{tabular}
+\end{table}

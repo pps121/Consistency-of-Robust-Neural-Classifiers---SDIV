@@ -1,0 +1,22 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Sensitivity check excluding DermaMNIST: pure FGSM robustness across MNIST, CIFAR-10, and PathMNIST (0\% label noise, $\varepsilon \in \{1,2,4,8\}/255$, 12 cells; zero constant-class collapses). Lower rank ($\downarrow$) is better.}
+\label{tab:pure_fgsm_no_derma}
+\begin{tabular}{lcccccc}
+\toprule
+Loss & Mean FGSM Acc (\%) & $\varepsilon$=8/255 Acc (\%) & Mean Macro-F1 (\%) & Mean Acc Rank $\downarrow$ & Mean F1 Rank $\downarrow$ & Worst Rank $\downarrow$ \\
+\midrule
+CCE & 41.55 & 26.63 & 40.28 & 6.58 & 6.58 & 9.0 \\
+MAE & \textbf{48.81} & \textbf{33.71} & \textbf{46.06} & \underline{3.58} & 3.83 & 8.0 \\
+GCE & 43.87 & 26.92 & 42.54 & 5.33 & 5.08 & 9.0 \\
+TruncGCE & 44.33 & 28.82 & 42.83 & 5.50 & 5.17 & 9.0 \\
+SCE & \underline{46.48} & \underline{32.75} & \underline{44.21} & \underline{3.58} & \underline{3.67} & \underline{7.0} \\
+TDPD-CCE & 42.28 & 27.54 & 40.89 & 6.25 & 6.00 & 9.0 \\
+TSCCE & 43.08 & 26.85 & 40.20 & 6.00 & 6.33 & 9.0 \\
+FCL & 43.81 & 28.47 & 42.07 & 5.08 & 5.17 & \underline{7.0} \\
+\midrule
+SDIV (ours) & 45.66 & 31.49 & 43.57 & \textbf{3.08} & \textbf{3.17} & \textbf{6.0} \\
+\bottomrule
+\end{tabular}
+\end{table}
