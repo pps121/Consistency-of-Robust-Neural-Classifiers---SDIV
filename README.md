@@ -1,4 +1,4 @@
-# Summary of Consistency of Robust Neural Classifiers (`SDIV`)
+# Consistency of Robust Neural Classifiers (`SDIV`)
 ---
 
 * **Benchmarks (6 total):**
