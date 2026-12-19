@@ -2,13 +2,12 @@
 
 ---
 
-## Protocol & Integrity Notes
 
 * **Benchmarks (6 total):**
   * **Vision (4, patch-based ViT encoder):** MNIST (`28×28`, `7×7` patches, `n=10,000`, 10 classes, 11.35% majority class), CIFAR-10 (`28×28`, `7×7` patches, `n=10,000`, 10 classes, 10.00% maj.), DermaMNIST (`64×64`, `8×8` patches, `n=2,005`, 7 classes, **66.88% maj.**), PathMNIST (`64×64`, `8×8` patches, `n=7,180`, 9 classes, 18.64% maj.).
   * **NLP (2, `bert-base-uncased`):** Emotion (`n=2,000`, 6 classes, 34.75% maj.), PubMedQA (`n=150`, 3 classes, **55.33% maj.**).
-* **Losses compared (9 total, zero omissions):** `CCE`, `MAE`, `GCE`, `TruncGCE`, `SCE`, `TDPD-CCE`, `TSCCE`, `FCL`, and `SDIV (ours)`.
-* **Zero test-set leakage:** Each official development pool is split into 5 stratified folds while holding out the official test set.
+* **Loss functions compared (total 9):** `CCE`, `MAE`, `GCE`, `TruncGCE`, `SCE`, `TDPD-CCE`, `TSCCE`, `FCL`, and `SDIV (ours)`.
+* * Each official development pool is split into 5 stratified folds while holding out the official test set.
   * **Uniform label noise (all 6 datasets, $\eta \in \{0,10,20,30,40\}\%$):** Noise is injected into training labels only; validation and test labels stay clean. `SDIV` $(\beta^*, \lambda^*)$ is selected separately per $(\text{dataset}, \eta)$ by 5-fold mean validation accuracy over the 17 valid pairs satisfying $\beta - \lambda(1-\beta) > 0$.
   * **Pure pixel-space $L_\infty$ FGSM (4 vision datasets only, $\eta=0\%$, $\varepsilon \in \{0,1,2,4,8\}/255$):** Untargeted perturbations computed on `[0,1]` pixels using `CCE` gradients uniformly across all losses. **No PGD was run.** `SDIV` $(\beta^*, \lambda^*)$ is selected separately per $(\text{dataset}, \eta, \varepsilon)$ by 5-fold mean FGSM validation accuracy.
 * **Final evaluation & uncertainty:** One full-development refit per method, evaluated once on the held-out test set. Error bars and shaded bands in the figures depict **exact 95% example-level percentile bootstrap CIs** (4,000 resamples) conditional on a single fitted model (not between-seed variance).
