@@ -109,7 +109,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 | FCL | 73.79 | **73.43** | 63.04 | 4.20 | 4.17 | 9.0 |
 | **SDIV (ours)** | **74.45** | 72.98 | <u>64.44</u> | **3.30** | **2.92** | **7.0** |
 
-* **Noisy-only check (24 cells, $\eta \in \{10,20,30,40\}\%$):** `SDIV` ranks **#1 on all five summary metrics** — Mean Acc `74.18%`, Mean Macro-F1 `64.02%`, Mean Acc Rank `3.40`, Mean F1 Rank `2.98`, Worst Rank `7.0`.
+* **Noisy-only check (24 cells, $\eta \in \{10,20,30,40\}\%$):** `SDIV` ranks **#1 on all five summary metrics** — Mean Acc `74.18%`, Mean Macro-F1 `64.02%`, Mean Acc Rank `3.40`, Mean F1 Rank `2.98`.
 
 ### Figures 1, 1b & 1c: Full Noise Trajectories and Head-to-Head Accuracy Gaps
 
@@ -202,3 +202,4 @@ Under pure FGSM, validation selection frequently favored $\lambda^*=-0.8$ at lar
 ---
 
 ## Directory Contents
+![Directory Structure](figures/directory_structure.png)
