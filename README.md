@@ -35,7 +35,7 @@ No single loss wins every cell, and specialist baselines win specific settings. 
 
 Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; red-boxed `★` marks the CV-selected $(\beta^*, \lambda^*)$. On the five larger benchmarks, $\lambda \in \{-0.4, 0, 0.2\}$ consistently outperforms $(\beta, \lambda)=(0.02, -0.8)$. On **PubMedQA**, the entire 17-point grid is nearly flat around the 55.33% majority-class rate (`55.18%–55.88%`).
 
-![Clean-Label SDIV Tuning Heatmaps](figures/fig0_clean_sdiv_heatmaps.png)
+![Clean-Label SDIV Tuning Heatmaps](summary/figures/fig0_clean_sdiv_heatmaps.png)
 
 ### Table 1: `SDIV` $(\beta, \lambda)$ Clean Validation Surface — PathMNIST & DermaMNIST
 
@@ -78,9 +78,9 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 
 ### Figure 0b & 0c: Clean-Label Test Accuracy (with 95% CI & Majority Baseline) and Macro-F1
 
-![Clean-Label Test Accuracy](figures/fig0b_clean_test_accuracy.png)
+![Clean-Label Test Accuracy](summary/figures/fig0b_clean_test_accuracy.png)
 
-![Clean-Label Test Macro-F1](figures/fig0c_clean_test_macro_f1.png)
+![Clean-Label Test Macro-F1](summary/figures/fig0c_clean_test_macro_f1.png)
 
 ### Clean-Data Dataset-by-Dataset Breakdown
 
@@ -112,11 +112,11 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 
 ### Figures 1, 1b & 1c: Full Noise Trajectories and Head-to-Head Accuracy Gaps
 
-![Figure 1: Vision Uniform Label Noise](figures/fig1_uniform_noise_vision.png)
+![Figure 1: Vision Uniform Label Noise](summary/figures/fig1_uniform_noise_vision.png)
 
-![Figure 1b: NLP Uniform Label Noise](figures/fig1b_uniform_noise_nlp.png)
+![Figure 1b: NLP Uniform Label Noise](summary/figures/fig1b_uniform_noise_nlp.png)
 
-![Figure 1c: SDIV Accuracy Gap vs CCE and Best Non-Collapsed Baseline](figures/fig1c_sdiv_delta_clean_and_noise.png)
+![Figure 1c: SDIV Accuracy Gap vs CCE and Best Non-Collapsed Baseline](summary/figures/fig1c_sdiv_delta_clean_and_noise.png)
 
 ### Noisy-Data Dataset-by-Dataset Breakdown
 
@@ -167,7 +167,7 @@ At $\varepsilon=8/255$, all 9 losses degrade severely on CIFAR-10 (`1.2%–8.4%`
 
 ### Figure 2: Pure FGSM Held-Out Test Accuracy
 
-![Figure 2: Pure FGSM Perturbations](figures/fig2_fgsm_vision.png)
+![Figure 2: Pure FGSM Perturbations](summary/figures/fig2_fgsm_vision.png)
 
 ---
 
@@ -181,7 +181,7 @@ Caveats on raw retention curves:
 * **Panel C (Vision FGSM, $\varepsilon=8/255$):** `SDIV`'s `48.73%` includes DermaMNIST constant-class collapse (`34.05%` excluding DermaMNIST, #3 behind `MAE` `39.34%` & `SCE` `36.31%`).
 * **Panel D (Rank map):** Dashed arcs around `(1,1)` are illustrative visual distance guides, not theoretical bounds.
 
-![Figure 3: Retention and Cross-Regime Rank Map](figures/fig3_semantic_tube.png)
+![Figure 3: Retention and Cross-Regime Rank Map](summary/figures/fig3_semantic_tube.png)
 
 ---
 
@@ -201,4 +201,4 @@ Under pure FGSM, validation selection frequently favored $\lambda^*=-0.8$ at lar
 ---
 
 ## Directory Contents
-![Directory Structure](figures/directory_structure.png)
+![Directory Structure](summary/figures/directory_structure.png)
