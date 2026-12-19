@@ -1,10 +1,5 @@
 # Experimental Summary — Robust Neural Classifiers (`SDIV`)
 
-This folder consolidates all **verified 5-fold cross-validation + held-out test results** from `../NoisyData-5CV/` for *No Unique Minimizer, No Problem: On the Consistency of Robust Neural Classifiers* (`arXiv:2608.08489`).
-
-* **Overleaf-ready LaTeX tables (`booktabs`):** [`tables/`](tables/)
-* **Publication figures (300 DPI `.png`):** [`figures/`](figures/)
-
 ---
 
 ## Protocol & Integrity Notes
@@ -44,7 +39,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 
 ![Clean-Label SDIV Tuning Heatmaps](figures/fig0_clean_sdiv_heatmaps.png)
 
-### Table 1: `SDIV` $(\beta, \lambda)$ Clean Validation Surface — PathMNIST & DermaMNIST ([`table1_sdiv_tuning_surface.tex`](tables/table1_sdiv_tuning_surface.tex))
+### Table 1: `SDIV` $(\beta, \lambda)$ Clean Validation Surface — PathMNIST & DermaMNIST
 
 | $\beta$ | PathMNIST $\lambda=-0.8$ | PathMNIST $\lambda=-0.4$ | PathMNIST $\lambda=0$ | PathMNIST $\lambda=0.2$ | DermaMNIST $\lambda=-0.8$ | DermaMNIST $\lambda=-0.4$ | DermaMNIST $\lambda=0$ | DermaMNIST $\lambda=0.2$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -54,7 +49,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 | 0.2 | 92.20 | **93.45** | 92.18 | 92.41 | 70.33 | 71.26 | 71.59 | <u>71.83</u> |
 | 0.5 | 92.45 | 92.10 | <u>93.19</u> | 92.56 | 71.39 | 71.34 | **72.01** | 71.46 |
 
-### Table 2: Clean-Label Held-Out Test Accuracy (%) — Vision ([`table2_clean_vision.tex`](tables/table2_clean_vision.tex))
+### Table 2: Clean-Label Held-Out Test Accuracy (%) — Vision 
 
 | Loss | MNIST | CIFAR-10 | DermaMNIST | PathMNIST |
 | --- | ---: | ---: | ---: | ---: |
@@ -68,7 +63,8 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 | FCL | 98.18 | 54.88 | 71.32 | 82.77 |
 | **SDIV (ours)** | 98.08 | **57.04** | **72.12** | 83.89 |
 
-### Table 3: Clean-Label Held-Out Test Accuracy (%) — NLP ([`table3_clean_nlp.tex`](tables/table3_clean_nlp.tex))
+### Table 3: Clean-Label Held-Out Test Accuracy (%) — NLP 
+
 
 | Loss | Emotion | PubMedQA |
 | --- | ---: | ---: |
@@ -98,7 +94,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 
 ## Uniform Label-Noise Results ($\eta = 0\%$–$40\%$)
 
-### Table 4: Uniform Label-Noise Summary — All 6 Benchmarks, 30 Cells ([`table4_uniform_noise_summary.tex`](tables/table4_uniform_noise_summary.tex))
+### Table 4: Uniform Label-Noise Summary — All 6 Benchmarks
 
 `‡` marks losses with at least one $\ge 99\%$ constant-class cell (`DermaMNIST`: `MAE`, `GCE`, `SCE`; `PubMedQA`: `MAE`, `SCE`).
 
@@ -137,7 +133,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 
 ## Pure FGSM Adversarial Robustness ($\eta = 0\%$, Vision Only)
 
-### Table 5: Pure FGSM Summary — All 4 Vision Benchmarks, 16 Cells ([`table5_pure_fgsm_summary.tex`](tables/table5_pure_fgsm_summary.tex))
+### Table 5: Pure FGSM Summary — All 4 Vision Benchmarks
 
 `‡` marks **100% constant-class collapse (class 5)** on DermaMNIST across $\varepsilon \in \{1,2,4,8\}/255$ (`MAE`, `GCE`, and `SDIV` at $(\beta^*, \lambda^*)=(0.02,-0.8)$), which inflates raw accuracy (`66.88%`) relative to Macro-F1 (`11.45%`).
 
@@ -153,7 +149,7 @@ Zero test-set leakage; gray `n/a` cells violate $\beta - \lambda(1-\beta) > 0$; 
 | FCL | 45.99 | 30.98 | 36.40 | 5.44 | 4.25 | <u>7.0</u> |
 | **SDIV (ours)‡** | <u>50.96</u> | <u>40.34</u> | 35.54 | **2.81** | <u>4.12</u> | **6.0** |
 
-### Table 5c: Sensitivity Check Excluding DermaMNIST — 12 Non-Collapsed Cells ([`table5c_pure_fgsm_no_derma_summary.tex`](tables/table5c_pure_fgsm_no_derma_summary.tex))
+### Table 5c: Sensitivity Check
 
 Across MNIST, CIFAR-10, and PathMNIST (zero constant-class collapses), `SDIV` beats `CCE` in **11/12 cells** and ranks **#1 in mean accuracy rank, Macro-F1 rank, and worst-case rank**:
 
@@ -191,7 +187,7 @@ Caveats on raw retention curves:
 
 ---
 
-## Table 6: Validation-Selected `SDIV` $(\beta^*, \lambda^*)$ Hyperparameters ([`table6_selected_hyperparams.tex`](tables/table6_selected_hyperparams.tex))
+## Table 6: Validation-Selected `SDIV` $(\beta^*, \lambda^*)$ Hyperparameters
 
 | Dataset | Clean | Noise 10% | Noise 20% | Noise 30% | Noise 40% |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -207,6 +203,3 @@ Under pure FGSM, validation selection frequently favored $\lambda^*=-0.8$ at lar
 ---
 
 ## Directory Contents
-
-* `tables/`: `table1_sdiv_tuning_surface.tex`, `table2_clean_vision.tex`, `table3_clean_nlp.tex`, `table4_uniform_noise_summary.tex`, `table5_pure_fgsm_summary.tex`, `table5c_pure_fgsm_no_derma_summary.tex`, `table6_selected_hyperparams.tex`
-* `figures/`: `fig0_clean_sdiv_heatmaps.png`, `fig0b_clean_test_accuracy.png`, `fig0c_clean_test_macro_f1.png`, `fig1_uniform_noise_vision.png`, `fig1b_uniform_noise_nlp.png`, `fig1c_sdiv_delta_clean_and_noise.png`, `fig2_fgsm_vision.png`, `fig3_semantic_tube.png`
