@@ -11,10 +11,14 @@
 * **Final evaluation & uncertainty:** One full-development refit per method, evaluated once on the held-out test set. Error bars and shaded bands in the figures depict **exact 95% example-level percentile bootstrap CIs** (4,000 resamples) conditional on a single fitted model (not between-seed variance).
 * **Collapse disclosure (`‡`):** All 9 losses are plotted without omission in every figure. Any cell with **$\ge 99\%$ single-class predictions** (verified from `class_error_analysis.csv`) is explicitly marked with `‡` (hatched bars or hollow circle rings).
 * **Unified source:** All tables and figures come from a single completed run (`NoisyData-5CV`, where $\eta=0\%$ matches `FGSM(η=0%, ε=0)` identically). Note that the separate archived `CleanData-5CV/` run used a different run signature and differs on 43/54 clean cells.
+---
+
+## Directory Contents
+![Directory Structure](summary/figures/directory_structure.png)
 
 ---
 
-## High-Level Takeaway Across All Regimes
+## Takeaway Across All Regimes
 
 | Regime | Cells | `SDIV` Mean Acc | `SDIV` Mean Macro-F1 | `SDIV` Mean Acc Rank ↓ | `SDIV` Mean F1 Rank ↓ | `SDIV` Worst Rank ↓ | `SDIV` vs `CCE` | Key Caveat |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
@@ -196,8 +200,3 @@ Caveats on raw retention curves:
 | PubMedQA | (0.5, -0.8) | (0.02, -0.8) | (0.2, 0.2) | (0.5, 0.2) | (0.02, -0.8) |
 
 Under pure FGSM, validation selection frequently favored $\lambda^*=-0.8$ at larger $\varepsilon$ — strong and non-collapsed on MNIST, CIFAR-10, and PathMNIST, but triggering the class-5 collapse documented above on imbalanced DermaMNIST.
-
----
-
-## Directory Contents
-![Directory Structure](summary/figures/directory_structure.png)
